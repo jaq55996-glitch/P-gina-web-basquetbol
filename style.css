@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+header {
+    background: linear-gradient(90deg, #ff6f00, #ff9800);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.contenido {
+    background-color: white;
+    padding: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.botones {
+    margin: 20px 0;
+}
+
+button {
+    background-color: #ff6f00;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin-right: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #e65c00;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.jugadores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.jugador {
+    background-color: #fafafa;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.jugador:hover {
+    transform: scale(1.03);
+}
+
+.jugador img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.logo {
+    width: 60px;
+    margin: 10px 0;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+#imagenes {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#imagenes img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.variante-contenedor {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#varianteSelect {
+    width: 320px;
+    max-width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ff6f00;
+    background-color: #fff3e0;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#varianteSelect:hover {
+    background-color: #ffe0b2;
+}
+
+#varianteSelect:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(255,111,0,0.6);
+}
+
+#varianteTexto {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+#varianteImagenes {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#varianteImagenes img {
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+}
+
+#varianteImagenes img:hover {
+    transform: scale(1.05);
+}

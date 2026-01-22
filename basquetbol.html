@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Basquetbol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏀 BASQUETBOL</h1>
+    <p>Historia, reglas y estrellas de la NBA</p>
+</header>
+
+<main>
+    <section class="contenido">
+        <h2>El Basquetbol</h2>
+        <p id="texto">
+            El basquetbol es uno de los deportes más influyentes y seguidos a nivel mundial.
+        </p>
+
+        <div id="imagenes"></div>
+
+        <div class="botones">
+            <button onclick="mostrarHistoria()">Historia</button>
+            <button onclick="mostrarReglas()">Reglas Básicas</button>
+            <button onclick="irInstagram()">Instagram NBA</button>
+        </div>
+
+        <h3>Estrellas del Basquetbol</h3>
+
+        <div class="jugadores">
+
+            <div class="jugador">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/michael-jordan-chicago-bulls-news-photo-1589276791.jpg?crop=1.00xw:0.718xh;0,0.119xh&resize=640:*" alt="Michael Jordan">
+                <h4>Michael Jordan</h4>
+                <img class="logo" src="https://upload.wikimedia.org/wikipedia/en/6/67/Chicago_Bulls_logo.svg" alt="Chicago Bulls">
+                <p>
+                    Equipo: Chicago Bulls (Retirado)<br>
+                    Considerado el mejor jugador de todos los tiempos. Ganó 6 campeonatos de la NBA.
+                </p>
+            </div>
+
+            <div class="jugador">
+                <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSRuMdGJoDeH-3CNIenasVEYdNpCszU7PYdiTasaH2XiLN0Qf9PoLHDBRn62SVkq-j1vs_zJNR-tzEwvF4" alt="LeBron James">
+                <h4>LeBron James</h4>
+                <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg" alt="Lakers">
+                <p>
+                    Equipo: Los Angeles Lakers<br>
+                    Jugador completo, líder dentro y fuera de la cancha.
+                </p>
+            </div>
+
+            <div class="jugador">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Kobe_Bryant_Dec_2014.jpg" alt="Kobe Bryant">
+                <h4>Kobe Bryant</h4>
+                <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Los_Angeles_Lakers_logo.svg" alt="Lakers">
+                <p>
+                    Equipo: Los Angeles Lakers (Retirado)<br>
+                    Leyenda de la NBA, conocido por su mentalidad ganadora.
+                </p>
+            </div>
+
+            <div class="jugador">
+                <img src="https://res.cloudinary.com/usopc-prod/image/upload/v1713550973/TeamUSA%20Assets/Migration/Athlete%20Profiles/Stephen%20Curry%20997380/Curry_s_thumbnail_997380.jpg" alt="Stephen Curry">
+                <h4>Stephen Curry</h4>
+                <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAXWdFI_yjDgjameBj7JwPTmWcN2DvOpYrtw&s" alt="Warriors">
+                <p>
+                    Equipo: Golden State Warriors<br>
+                    Revolucionó el baloncesto moderno con el tiro de tres puntos.
+                </p>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<h3>Variantes del Basquetbol</h3>
+
+<div class="variante-contenedor">
+    <select id="varianteSelect" onchange="mostrarVariante(this.value)">
+        <option value="">🏀 Selecciona una variante</option>
+        <option value="3x3">Baloncesto 3x3</option>
+        <option value="silla">Baloncesto en silla de ruedas</option>
+        <option value="streetball">Streetball (Básquet Callejero)</option>
+    </select>
+
+    <p id="varianteTexto"></p>
+    <div id="varianteImagenes"></div>
+</div>
+
+<footer>
+    <p>© 2026 | Blog Basquetbol</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
